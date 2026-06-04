@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Dhaaga",
+    "slug": "dhaaga",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#0d0b1f" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.dhaaga",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Dhaaga shares your location with your loved one.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Dhaaga keeps you connected by sharing your location even in the background.",
+        "UIBackgroundModes": ["location", "fetch"]
+      }
+    },
+    "android": {
+      "package": "com.yourname.dhaaga",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "Dhaaga keeps you connected by sharing your location even in the background."
+      }]
+    ]
+  }
+}
